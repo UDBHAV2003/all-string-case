@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* margin-bottom: 10PX; */
+}
+
+html,
+body {
+  min-width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+html {
+  font-size: 25px;
+}
+
+
+h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.change-case {
+  text-align: center;
+  background-color: greenyellow;
+  margin-inline: 30px;
+  margin-block: 15px;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  margin-bottom: 35px;
+}
+.change-case span {
+  background-color: black;
+  color: aliceblue;
+  padding-inline: 0.5rem;
+  padding-block: 0.2rem;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.change-case #lower-case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+
+.case-show{
+    margin-top: 0.5rem;
+    font-size: 0.7rem ;
+    font-weight: 800;
+
+}
+
+
+
+
+
+
+.text-style {
+  display: block;
+  width: 84vw;
+  background-color: greenyellow;
+  margin-inline: 30px;
+  margin-block: 15px;
+  padding: 20px;
+  border-radius: 5px;
+  
+  margin-bottom: 35px;
+  /* display: block; */
+}
+
+
+.change-case #UPPER-CASE {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+
+#camel-Case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+#Pascal-Case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+#snake_case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+#SCREAMING-SNAKE-CASE {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+#kebab-case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+
+#Train-Case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
+#Title-Case {
+  position: absolute;
+  left: 1.9rem;
+  top: -0.6rem;
+}
